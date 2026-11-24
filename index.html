@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seller Ops</title>
+  <meta name="description" content="Plataforma de gestão e otimização de promoções para vendedores de marketplace.">
+  <style>
+    :root {
+      --bg: #f7f8fa; --surface: #ffffff; --text: #1c2230; --muted: #5b6475;
+      --accent: #2f5bea; --accent-soft: #e8eefd; --border: #e3e6ec;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11141a; --surface: #191d25; --text: #e8ebf1; --muted: #9aa3b4;
+        --accent: #7c9bff; --accent-soft: #1e2740; --border: #2a303c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 48px 16px 64px; }
+    header .tag {
+      display: inline-block; font-size: 13px; font-weight: 600; color: var(--accent);
+      background: var(--accent-soft); padding: 4px 10px; border-radius: 999px;
+    }
+    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 16px 0 12px; }
+    .lead { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0; }
+    .grid {
+      display: grid; gap: 16px; margin-top: 40px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px;
+    }
+    .card h2 { font-size: 16px; margin: 0 0 6px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    section.note { margin-top: 40px; }
+    section.note h2 { font-size: 18px; margin: 0 0 8px; }
+    section.note p, section.note li { color: var(--muted); }
+    footer { margin-top: 48px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="tag">Em desenvolvimento · piloto</span>
+      <h1>Seller Ops</h1>
+      <p class="lead">Plataforma web que ajuda vendedores do Mercado Livre a decidir, anúncio por anúncio, qual promoção traz o melhor equilíbrio entre benefício ao comprador e margem do vendedor.</p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Radar de promoções</h2>
+        <p>Reúne as campanhas disponíveis para cada anúncio, inclusive as co-participadas, e destaca oportunidades ainda não aproveitadas.</p>
+      </div>
+      <div class="card">
+        <h2>Simulação de margem</h2>
+        <p>Calcula recebimento líquido e margem de contribuição de cada cenário, considerando tarifas, frete e custo do produto.</p>
+      </div>
+      <div class="card">
+        <h2>Recomendações assistidas</h2>
+        <p>Sugere a melhor campanha conforme a política comercial do vendedor, que aprova cada decisão antes de qualquer alteração.</p>
+      </div>
+      <div class="card">
+        <h2>Estoque Full</h2>
+        <p>Aponta quais peças valem ser enviadas ao centro de distribuição, com base em giro, margem e custo de envio.</p>
+      </div>
+    </div>
+
+    <section class="note">
+      <h2>Como os dados são usados</h2>
+      <ul>
+        <li>O acesso à conta acontece apenas por autorização OAuth concedida pelo próprio vendedor, que pode revogá-la a qualquer momento.</li>
+        <li>Na fase atual, o acesso é somente leitura: anúncios, promoções, tarifas, pedidos e estoque.</li>
+        <li>Alterações em promoções, em fases futuras, só ocorrem com aprovação do vendedor e ficam registradas em histórico.</li>
+      </ul>
+    </section>
+
+    <footer>Seller Ops · produto independente, sem vínculo oficial com o Mercado Livre.</footer>
+  </div>
+</body>
+</html>

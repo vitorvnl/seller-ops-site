@@ -6,7 +6,7 @@
   <title>Crivo Vendas</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="description" content="Plataforma de gestão e otimização de promoções para vendedores de marketplace.">
+  <meta name="description" content="Plataforma de gestão de promoções, preços, anúncios, publicidade e atendimento para vendedores de marketplace.">
   <style>
     :root {
       --bg: #f7f8fa; --surface: #ffffff; --text: #1c2230; --muted: #5b6475;
@@ -56,7 +56,7 @@
       <img class="logo" src="logo.png" alt="Logotipo do Crivo Vendas" width="115" height="120">
       <span class="tag">Em desenvolvimento · piloto</span>
       <h1>Crivo Vendas</h1>
-      <p class="lead">Plataforma web que ajuda vendedores do Mercado Livre a decidir, anúncio por anúncio, qual promoção traz o melhor equilíbrio entre benefício ao comprador e margem do vendedor, e a manter preços e anúncios em dia.</p>
+      <p class="lead">Plataforma web que ajuda vendedores do Mercado Livre a decidir, anúncio por anúncio, qual promoção traz o melhor equilíbrio entre benefício ao comprador e margem do vendedor, e a cuidar de preços, anúncios, publicidade e atendimento num só lugar.</p>
     </header>
 
     <div class="grid">
@@ -74,7 +74,19 @@
       </div>
       <div class="card">
         <h2>Gestão de preços e anúncios</h2>
-        <p>Altera preços, adere a promoções e cria, pausa ou encerra anúncios, sempre depois da aprovação do vendedor.</p>
+        <p>Altera preços, adere a promoções e cria, pausa ou encerra anúncios, seguindo as regras aprovadas pelo vendedor.</p>
+      </div>
+      <div class="card">
+        <h2>Atendimento a perguntas</h2>
+        <p>Responde perguntas dos anúncios e mensagens pós-venda no padrão definido pelo vendedor e passa para um atendente quando não há resposta segura.</p>
+      </div>
+      <div class="card">
+        <h2>Publicidade</h2>
+        <p>Acompanha o resultado das campanhas de anúncios patrocinados e ajusta orçamento e anúncios participantes conforme a margem de cada produto.</p>
+      </div>
+      <div class="card">
+        <h2>Faturamento</h2>
+        <p>Consolida receitas, tarifas, movimentações e saldos da conta para mostrar o resultado real de cada venda e de cada campanha.</p>
       </div>
       <div class="card">
         <h2>Estoque Full</h2>
@@ -86,9 +98,11 @@
       <h2>Como os dados são usados</h2>
       <ul>
         <li>O acesso à conta acontece apenas por autorização OAuth concedida pelo próprio vendedor, que pode revogá-la a qualquer momento.</li>
-        <li>Leitura: anúncios, promoções, tarifas, pedidos, visitas e estoque.</li>
-        <li>Escrita: alteração de preços, adesão a promoções e criação, pausa ou encerramento de anúncios.</li>
-        <li>Toda alteração é aprovada pelo vendedor antes de ser feita e fica registrada em histórico.</li>
+        <li>Leitura: anúncios, promoções, tarifas, pedidos, envios, visitas, estoque, perguntas e mensagens, campanhas de publicidade, receitas, movimentações e saldos.</li>
+        <li>Escrita: preços, adesão a promoções, criação, pausa ou encerramento de anúncios, campanhas de publicidade e respostas a perguntas e mensagens.</li>
+        <li>Dados de faturamento são apenas lidos, nunca alterados.</li>
+        <li>Toda alteração segue regras definidas e aprovadas pelo vendedor, que pode exigir aprovação caso a caso, e fica registrada em histórico.</li>
+        <li>Perguntas e mensagens de compradores são usadas apenas para responder em nome do vendedor e não são compartilhadas com terceiros. As respostas seguem as regras do Mercado Livre e não incluem contatos ou links externos.</li>
       </ul>
     </section>
 

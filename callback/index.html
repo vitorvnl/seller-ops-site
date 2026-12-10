@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
-  <title>Seller Ops Autorização</title>
+  <title>Crivo ML · Autorização</title>
   <style>
     :root {
       --bg: #f7f8fa; --surface: #ffffff; --text: #1c2230; --muted: #5b6475;
@@ -88,7 +88,7 @@
         box.appendChild(el('h1', null, 'Autorização não concluída'));
         box.appendChild(el('p', null, 'O Mercado Livre retornou: ' + error + (params.get('error_description') ? ' — ' + params.get('error_description') : '')));
       } else {
-        box.appendChild(el('h1', null, 'Página de retorno do Seller Ops'));
+        box.appendChild(el('h1', null, 'Página de retorno do Crivo ML'));
         box.appendChild(el('p', null, 'Esta página recebe o retorno da autorização OAuth. Nenhum código foi encontrado no endereço.'));
       }
     })();
